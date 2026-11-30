@@ -129,8 +129,8 @@ or updates BatoX over SSH, and shows you the address and the API token at the en
 ### Option 2: the BatoX app, from your phone
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6839734943"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="54" vspace="13"></a>
-  <a href="https://play.google.com/store/apps/details?id=br.com.algore.batox"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="80"></a>
+  <a href="https://apps.apple.com/app/id6839734943"><img src="docs/assets/badges/app-store.svg" alt="Download on the App Store" height="54"></a>
+  <a href="https://play.google.com/store/apps/details?id=br.com.algore.batox"><img src="docs/assets/badges/google-play.png" alt="Get it on Google Play" height="54"></a>
 </p>
 
 The **[BatoX app](https://github.com/monteirohat/batox-mobile)** for iPhone and Android installs

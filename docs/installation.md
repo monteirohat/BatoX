@@ -69,8 +69,8 @@ updates BatoX over SSH like the installer, from the phone, and then manages the 
 screen of the web app.
 
 <p>
-  <a href="https://apps.apple.com/app/id6839734943"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="54" vspace="13"></a>
-  <a href="https://play.google.com/store/apps/details?id=br.com.algore.batox"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="80"></a>
+  <a href="https://apps.apple.com/app/id6839734943"><img src="assets/badges/app-store.svg" alt="Download on the App Store" height="54"></a>
+  <a href="https://play.google.com/store/apps/details?id=br.com.algore.batox"><img src="assets/badges/google-play.png" alt="Get it on Google Play" height="54"></a>
 </p>
 
 1. Get the app from the [App Store](https://apps.apple.com/app/id6839734943) or
