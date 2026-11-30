@@ -26,7 +26,10 @@ keep an eye on the hardware, without pulling the SD card or opening a network sh
 It is a single self-contained binary: the web app is embedded, the catalog uses a pure-Go SQLite
 driver, and there are no runtime dependencies to install on the console. The easiest way to get it
 there is the **[BatoX Installer](https://github.com/monteirohat/BatoX_Installer)**, a desktop app that installs and updates BatoX in a few
-clicks, no terminal needed.
+clicks, no terminal needed. On a phone, the **BatoX app**, on the
+[App Store](https://apps.apple.com/app/id6839734943) and
+[Google Play](https://play.google.com/store/apps/details?id=br.com.algore.batox), installs it too
+and has every screen of the web app.
 
 <p align="center">
   <img src="docs/assets/screenshots/dashboard.png" alt="BatoX dashboard" width="900">
@@ -123,7 +126,19 @@ or updates BatoX over SSH, and shows you the address and the API token at the en
    and click **Check console**.
 3. Click **Install**. Use the same app later to update to a new version.
 
-### Option 2: install a release by hand
+### Option 2: the BatoX app, from your phone
+
+<p align="center">
+  <a href="https://apps.apple.com/app/id6839734943"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="54" vspace="13"></a>
+  <a href="https://play.google.com/store/apps/details?id=br.com.algore.batox"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="80"></a>
+</p>
+
+The **[BatoX app](https://github.com/monteirohat/batox-mobile)** for iPhone and Android installs
+and updates BatoX over SSH like the installer, from the phone, on the same network as the console.
+Choose **Install BatoX on a console**, enter `batocera.local` or the console's IP address and the
+SSH login, and pick a version. The app then keeps the token and has every screen of the web app.
+
+### Option 3: install a release by hand
 
 Download `batox-linux-arm64` (Raspberry Pi) or `batox-linux-amd64` (PC) and the `batox` service
 script from the [latest release](https://github.com/monteirohat/batox/releases), then run:
@@ -140,7 +155,7 @@ ssh root@$HOST "chmod +x /userdata/system/batox/batox /userdata/system/services/
   && sleep 2 && cat /userdata/system/batox/token"
 ```
 
-### Option 3: build from source
+### Option 4: build from source
 
 Requires Go 1.24+ and `make`:
 
@@ -160,8 +175,8 @@ token.
 Go to **http://batocera.local:8080**. On the first visit, open the **Access** screen, paste the
 token and click **Save and test**. The token is stored only in that browser.
 
-The BatoX Installer shows the token at the end; with the other options, read it with
-`ssh root@batocera.local cat /userdata/system/batox/token`.
+The BatoX Installer and the BatoX app show the token at the end; with the other options, read
+it with `ssh root@batocera.local cat /userdata/system/batox/token`.
 
 See the [installation guide](docs/installation.md) for SSH setup, upgrades, uninstalling and
 troubleshooting.
@@ -217,6 +232,10 @@ Ideas and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - **[BatoX Installer](https://github.com/monteirohat/BatoX_Installer)**: the desktop app that installs and updates BatoX on a Batocera
   console (Electron, React and TypeScript).
+- **[BatoX app](https://github.com/monteirohat/batox-mobile)**: BatoX for iPhone and Android, on the
+  [App Store](https://apps.apple.com/app/id6839734943) and
+  [Google Play](https://play.google.com/store/apps/details?id=br.com.algore.batox); it installs
+  BatoX on a console and has every screen of the web app (Expo and React Native).
 
 ## Support the project
 
